@@ -18,7 +18,7 @@ image with which your Spoke containers are started `FROM`. Supervisor is
 installed here to make sure that all contents of the actual Spoke container
 Dockerfile are for the application itself; not the topology management.
 
-Any Spoke container run from this base needs to have certain design principals.
+Any Spoke container run from this base needs to have certain design principles.
 Check out the documentation [here](https://github.com/radial/docs) for more
 details.
 

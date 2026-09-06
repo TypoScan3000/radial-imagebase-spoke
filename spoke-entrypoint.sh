@@ -101,10 +101,10 @@ do_first_run_tasks() {
     # To easily see which program the Supervisor runtime files belong to.
     touch /run/supervisor/$HOSTNAME/$SPOKE_NAME
 
-    # Here we trick Supervisor into storing it's socket and pid files in a
+    # Here we trick Supervisor into storing its socket and pid files in a
     # dynamic directory.  The supervisor.conf file doesn't allow use of
     # %(host_node_name)s when defining a pid or socketfile. But we want that,
-    # so we use $(here)s which uses the location of the configuration file
+    # so we use %(here)s which uses the location of the configuration file
     # itself.
     ln -sf /config/supervisor/supervisord.conf /run/supervisor/$HOSTNAME/supervisord.conf
 }

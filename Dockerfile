@@ -37,7 +37,7 @@ ONBUILD RUN     apt-get -q update &&\
 
 # By default, the contents of '/data' is owned by root (set in the
 # radial/hub-base Dockerfile) with 755 folder permissions. If this folder, or
-# any of it's subfolders, need to have different permissions or ownership, it
+# any of its subfolders, need to have different permissions or ownership, it
 # must be done in the entrypoint.sh script for that spokes application (the one
 # started in the Supervisor .ini file). Since '/data' is a volume container,
 # this cannot be done in any of the Dockerfiles themselves. Remember to
